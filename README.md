@@ -8,3 +8,13 @@
 
 `main` 브랜치에 올리면 1~2분 안에 사이트에 반영됩니다.
 영문 문구를 고칠 때는 `KO`의 같은 문구도 함께 고쳐야 한국어 화면에 적용됩니다.
+
+## 검색 노출
+
+`index.html`, `ko/index.html`, `sitemap.xml`, `robots.txt`는 `tools/build.py`가 만듭니다. 직접 고치지 말고 원본 페이지를 고친 뒤 다시 실행합니다.
+
+```
+python3 tools/build.py 원본_index.html
+```
+
+검색 제목과 설명, Google Search Console 확인 코드(`VERIFY`)는 `tools/build.py` 위쪽에 있습니다.
