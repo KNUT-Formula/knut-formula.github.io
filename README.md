@@ -2,7 +2,7 @@
 
 한국교통대학교 KNUT Racing 팀 홈페이지입니다. GitHub Pages로 게시합니다.
 
-- 주소: https://knut-formula.github.io/
+- 주소: https://knut-racing-team.github.io/
 - `index.html`: 페이지 본문, 스타일, 스크립트, 한국어 번역표(맨 아래 스크립트의 `KO`)
 - `img/`: 사진과 로고
 
