@@ -6,7 +6,7 @@ Writes index.html (English metadata), ko/index.html (Korean), sitemap.xml and ro
 import datetime, html, json, pathlib, re, sys
 
 SITE = "https://knut-racing-team.github.io/"
-VERIFY = ""  # Google Search Console "HTML tag" content value
+VERIFY = "m6OcOnyJThmkgV9ENe-aINisgxuK2kFl-8VuSuWg9Gw"  # Google Search Console "HTML tag" content value
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PAGES = {
     "en": ("", "KNUT Racing | Formula Student Team, Korea National University of Transportation",
