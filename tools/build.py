@@ -9,10 +9,10 @@ SITE = "https://knut-racing-team.github.io/"
 VERIFY = "m6OcOnyJThmkgV9ENe-aINisgxuK2kFl-8VuSuWg9Gw"  # Google Search Console "HTML tag" content value
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PAGES = {
-    "en": ("", "KNUT Racing | Formula Student Team, Korea National University of Transportation",
+    "en": ("", "KNUT Racing",
            "KNUT Racing is the student Formula team of Korea National University of Transportation (KNUT), building the XEF-01 electric race car for the 2027 KSAE Formula season.",
            "en_US"),
-    "ko": ("ko/", "KNUT Racing | 한국교통대학교 자작 포뮬러 팀",
+    "ko": ("ko/", "KNUT Racing",
            "한국교통대학교 자동차공학과 학생 포뮬러 팀 KNUT Racing입니다. 2027 KSAE 대회 E-Formula 부문에 출전할 전기 포뮬러 차량 XEF-01을 직접 설계하고 제작합니다.",
            "ko_KR"),
 }
@@ -24,7 +24,7 @@ def head(lang):
     up = "../" if path else ""
     org = {"@context": "https://schema.org", "@graph": [
         {"@type": "WebSite", "name": "KNUT Racing", "alternateName": ["KNUT Racing Team", "한국교통대학교 KNUT Racing"], "url": SITE},
-        {"@type": "Organization", "name": "KNUT Racing", "url": SITE, "logo": SITE + "favicon.svg",
+        {"@type": "Organization", "name": "KNUT Racing", "url": SITE, "logo": SITE + "favicon.png",
          "description": desc, "email": "knut.formula0429@gmail.com",
          "sameAs": ["https://www.instagram.com/knut_racing_/"],
          "parentOrganization": {"@type": "CollegeOrUniversity", "name": "Korea National University of Transportation", "alternateName": "한국교통대학교"}}]}
@@ -33,6 +33,7 @@ def head(lang):
            f'<link rel="canonical" href="{SITE}{path}">']
     out += [f'<link rel="alternate" hreflang="{l}" href="{SITE}{p[0]}">' for l, p in PAGES.items()]
     out += [f'<link rel="alternate" hreflang="x-default" href="{SITE}">',
+            f'<link rel="icon" type="image/png" sizes="192x192" href="{up}favicon.png">',
             f'<link rel="icon" type="image/svg+xml" href="{up}favicon.svg">',
             '<meta property="og:type" content="website">', '<meta property="og:site_name" content="KNUT Racing">',
             f'<meta property="og:title" content="{e(title)}">', f'<meta property="og:description" content="{e(desc)}">',
